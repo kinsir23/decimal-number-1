@@ -477,6 +477,87 @@
 </div>
 
 
+
+<!-- 小數末尾零 -->
+<div class="section-title" style="font-size:1.05em; background: linear-gradient(90deg,#e0f2fe,#f0fdf4); border-left-color:#0ea5e9; color:#0c4a6e; margin-top:20px;">
+  🔍 小數的零：可以省略嗎？
+</div>
+
+<div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); gap:16px; margin-bottom:24px;">
+
+  <div style="background:white; border-radius:14px; padding:18px 20px; border:2px solid #86efac; box-shadow:0 4px 12px rgba(134,239,172,0.2);">
+    <h3 style="color:#16a34a; font-size:1em; margin-bottom:12px;">✅ 末尾的零 → 可以省略</h3>
+    <div style="font-size:0.9em; color:#374151; margin-bottom:6px;">小數點後最後面的零，去掉後數值不變</div>
+    <div style="display:flex; flex-direction:column; gap:8px; margin-top:10px;">
+      <div style="display:flex; align-items:center; gap:8px; background:#f0fdf4; border-radius:8px; padding:7px 12px;">
+        <span style="font-weight:bold; color:#dc2626; font-size:1.05em;">0.5<span style="text-decoration:line-through; color:#9ca3af;">0</span></span>
+        <span style="color:#6b7280;">=</span>
+        <span style="font-weight:bold; color:#059669; font-size:1.05em;">0.5</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px; background:#f0fdf4; border-radius:8px; padding:7px 12px;">
+        <span style="font-weight:bold; color:#dc2626; font-size:1.05em;">0.25<span style="text-decoration:line-through; color:#9ca3af;">0</span></span>
+        <span style="color:#6b7280;">=</span>
+        <span style="font-weight:bold; color:#059669; font-size:1.05em;">0.25</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px; background:#f0fdf4; border-radius:8px; padding:7px 12px;">
+        <span style="font-weight:bold; color:#dc2626; font-size:1.05em;">6.07<span style="text-decoration:line-through; color:#9ca3af;">0</span></span>
+        <span style="color:#6b7280;">=</span>
+        <span style="font-weight:bold; color:#059669; font-size:1.05em;">6.07</span>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:white; border-radius:14px; padding:18px 20px; border:2px solid #fca5a5; box-shadow:0 4px 12px rgba(252,165,165,0.2);">
+    <h3 style="color:#dc2626; font-size:1em; margin-bottom:12px;">❌ 中間的零 → 不可省略</h3>
+    <div style="font-size:0.9em; color:#374151; margin-bottom:6px;">省略後數值會改變，意思完全不同！</div>
+    <div style="display:flex; flex-direction:column; gap:8px; margin-top:10px;">
+      <div style="display:flex; align-items:center; gap:8px; background:#fef2f2; border-radius:8px; padding:7px 12px;">
+        <span style="font-weight:bold; color:#dc2626; font-size:1.05em;">0.<strong style="color:#dc2626; background:#fecaca; border-radius:3px; padding:0 2px;">0</strong>8</span>
+        <span style="color:#dc2626; font-weight:bold;">≠</span>
+        <span style="font-weight:bold; color:#9ca3af; font-size:1.05em; text-decoration:line-through;">0.8</span>
+        <span style="font-size:0.8em; color:#dc2626;">❌ 差10倍！</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px; background:#fef2f2; border-radius:8px; padding:7px 12px;">
+        <span style="font-weight:bold; color:#dc2626; font-size:1.05em;">6.<strong style="color:#dc2626; background:#fecaca; border-radius:3px; padding:0 2px;">0</strong>7</span>
+        <span style="color:#dc2626; font-weight:bold;">≠</span>
+        <span style="font-weight:bold; color:#9ca3af; font-size:1.05em; text-decoration:line-through;">6.7</span>
+        <span style="font-size:0.8em; color:#dc2626;">❌ 完全不同！</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px; background:#fef2f2; border-radius:8px; padding:7px 12px;">
+        <span style="font-weight:bold; color:#dc2626; font-size:1.05em;">0.3<strong style="color:#dc2626; background:#fecaca; border-radius:3px; padding:0 2px;">0</strong>5</span>
+        <span style="color:#dc2626; font-weight:bold;">≠</span>
+        <span style="font-weight:bold; color:#9ca3af; font-size:1.05em; text-decoration:line-through;">0.35</span>
+        <span style="font-size:0.8em; color:#dc2626;">❌ 完全不同！</span>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:white; border-radius:14px; padding:18px 20px; border:2px solid #fde68a; box-shadow:0 4px 12px rgba(253,230,138,0.2);">
+    <h3 style="color:#b45309; font-size:1em; margin-bottom:12px;">⚠️ 整數位的零 → 不可省略</h3>
+    <div style="font-size:0.9em; color:#374151; margin-bottom:6px;">小於1的小數，整數位必須寫 0</div>
+    <div style="display:flex; flex-direction:column; gap:8px; margin-top:10px;">
+      <div style="display:flex; align-items:center; gap:8px; background:#fefce8; border-radius:8px; padding:7px 12px;">
+        <span style="font-weight:bold; color:#059669; font-size:1.05em;"><strong style="background:#fde68a; border-radius:3px; padding:0 2px;">0</strong>.5</span>
+        <span style="color:#6b7280; font-size:0.85em;">← 整數位 0 必須保留</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px; background:#fefce8; border-radius:8px; padding:7px 12px;">
+        <span style="font-weight:bold; color:#b45309; font-size:1.05em; text-decoration:line-through;">.5</span>
+        <span style="color:#dc2626; font-weight:bold;">← ❌ 錯誤寫法</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div style="background:linear-gradient(135deg,#e0f2fe,#f0fdf4); border-radius:12px; padding:14px 20px; margin-bottom:24px; border:2px solid #7dd3fc;">
+  <div style="font-weight:bold; color:#0369a1; margin-bottom:8px;">📝 總結口訣</div>
+  <div style="display:flex; flex-direction:column; gap:6px; font-size:0.95em;">
+    <div>✅ <strong>末尾零</strong>（小數點後最後的零）→ <span style="color:#059669; font-weight:bold;">可以省略</span></div>
+    <div>❌ <strong>中間零</strong>（夾在數字之間的零）→ <span style="color:#dc2626; font-weight:bold;">不可省略</span></div>
+    <div>❌ <strong>整數位零</strong>（小數點前的 0）→ <span style="color:#dc2626; font-weight:bold;">不可省略</span></div>
+  </div>
+</div>
+
 <!-- 第二部分 -->
 <div class="section-title">📌 第二部分：認識分數轉小數（分母是 10、100、1000）</div>
 
